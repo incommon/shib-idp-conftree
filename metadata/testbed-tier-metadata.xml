@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EntitiesDescriptor 
+    Name="https://testbed.tier.internet2.edu/metdata.xml"
+    xmlns="urn:oasis:names:tc:SAML:2.0:metadata"
+    xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui"
+    xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+    xmlns:shibmd="urn:mace:shibboleth:metadata:1.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<EntityDescriptor entityID="https://comanage.testbed.tier.internet2.edu/shibboleth"
+			  xmlns="urn:oasis:names:tc:SAML:2.0:metadata"
+			  xmlns:ds="http://www.w3.org/2000/09/xmldsig#"
+			  xmlns:shibmd="urn:mace:shibboleth:metadata:1.0"
+			  xmlns:idpdisc="urn:oasis:names:tc:SAML:profiles:SSO:idp-discovery-protocol"
+			  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	    <SPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+		<Extensions>
+		    <idpdisc:DiscoveryResponse index="1" Binding="urn:oasis:names:tc:SAML:profiles:SSO:idp-discovery-protocol" Location="https://comanage.testbed.tier.internet2.edu/Shibboleth.sso/Login" />
+		</Extensions>
+
+		<KeyDescriptor>
+		    <ds:KeyInfo>
+			    <ds:X509Data>
+			        <ds:X509Certificate>
+MIIDMDCCAhigAwIBAgIJANQLfLilAwsWMA0GCSqGSIb3DQEBBQUAMC4xLDAqBgNV
+BAMTI2NvbWFuYWdlLnRlc3RiZWQudGllci5pbnRlcm5ldDIuZWR1MB4XDTE2MDMz
+MDE1MjA0MVoXDTI2MDMyODE1MjA0MVowLjEsMCoGA1UEAxMjY29tYW5hZ2UudGVz
+dGJlZC50aWVyLmludGVybmV0Mi5lZHUwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAw
+ggEKAoIBAQDQsAVSXx2VqDY2ZTHD5EhPwZV7uG/KgISpNqNG9kbKjgLJIPJUchJq
+pKXrn3S8HNS2/X83AEQ5MfrZePejqOpCLOPWy6xdV8INAhNnQTrE8cRy+agw4KZZ
+s2CcEk4ygrqy5j94iyXtXQtlBrjc+no3op50mx30+C2nNJul2fOokS1eL7s3Ly4G
+mH7dPKJ7o+V2Vk2C1Gf9raKw1OopJdVODQtrsh0IZWq0TYttZJSYBfTYWeY2odHf
+LbyDVJE3TTKI218pUniioQWaen0xlVeDYUGfgV7OI/igzbZQH21aL8kuvlHaEk9C
+Iia7xF75dsTZKBgvZGP5F6edseg08ZgRAgMBAAGjUTBPMC4GA1UdEQQnMCWCI2Nv
+bWFuYWdlLnRlc3RiZWQudGllci5pbnRlcm5ldDIuZWR1MB0GA1UdDgQWBBRND+Pv
+9+iGs9g1+/Qo1ek+XoulzDANBgkqhkiG9w0BAQUFAAOCAQEAqRcBmk5sPtBemUVz
+FGagyARq0qchuUCNA0AyPZJruIY9zN4x6FXThOG5lfmMHfiQvWU8TlUeHrRTwmxE
+fbFUz27GKyKblZyHG2ZbMG2lMdFRUdp5/x+UeRKu30F3rm9lpdnzUL9OO7xuJyNi
+DosFzcJYgfSdAef5RhrzBoSevZEIKMQKmz6uEyXd5nrCuMnC/N4MeWV1Ddx6EK5d
+Yq+yoXUjcagcmfaewmtt2RhdMirM9GRMdkTJN0HQOiAh81iuOMCnA5A+7Bt8pDip
+UhREPDe27PAepEtACSDSRgSh0ySCGDJhnKjbkSOHHlxX/DJeeC/fD+W/z2MeML21
++1bAhg==
+			        </ds:X509Certificate>
+			    </ds:X509Data>
+		    </ds:KeyInfo>
+		</KeyDescriptor>
+
+		<AssertionConsumerService
+		    Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+		    Location="https://comanage.testbed.tier.internet2.edu/Shibboleth.sso/SAML2/POST" index="1"/>
+
+		<AssertionConsumerService
+		    Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST-SimpleSign"
+		    Location="https://comanage.testbed.tier.internet2.edu/Shibboleth.sso/SAML2/POST-SimpleSign" index="2"/>
+
+		<AssertionConsumerService
+		    Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Artifact"
+		    Location="https://comanage.testbed.tier.internet2.edu/Shibboleth.sso/SAML2/Artifact" index="3"/>
+
+		<AssertionConsumerService
+		    Binding="urn:oasis:names:tc:SAML:2.0:bindings:PAOS"
+		    Location="https://comanage.testbed.tier.internet2.edu/Shibboleth.sso/SAML2/ECP" index="4"/>
+	    </SPSSODescriptor>
+
+	    <Organization>
+		<OrganizationName xml:lang="en">TIER Testbed Internet2</OrganizationName>
+		<OrganizationDisplayName xml:lang="en">TIER Testbed Internet2</OrganizationDisplayName>
+	    </Organization>
+
+	    <ContactPerson contactType="technical">
+		<GivenName>Scott</GivenName>
+		<SurName>Koranda</SurName>
+		<EmailAddress>skoranda@sphericalcowgroup.com</EmailAddress>
+	    </ContactPerson>
+
+    </EntityDescriptor>
+
+</EntitiesDescriptor>
