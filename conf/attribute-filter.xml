@@ -45,9 +45,10 @@
         </AttributeRule>
     </AttributeFilterPolicy>
 	-->
-	<AttributeFilterPolicy id="releaseToAnyone">
-        <PolicyRequirementRule xsi:type="ANY" />
-
+	<AttributeFilterPolicy id="releaseRandSAttributeBundle">
+        <PolicyRequirementRule xsi:type="AttributeRequesterEntityAttributeExactMatch"
+			attributeName="http://macedir.org/entity-category"
+			attributeValue="http://refeds.org/category/research-and-scholarship"/>
         <AttributeRule attributeID="eduPersonPrincipalName">
             <PermitValueRule xsi:type="ANY" />
         </AttributeRule>
