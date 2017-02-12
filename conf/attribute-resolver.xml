@@ -84,7 +84,7 @@
                 %{idp.attribute.resolver.LDAP.searchFilter}
             ]]>
         </FilterTemplate>
-		<dc:ReturnAttributes>givenName sn displayName mail uid</dc:ReturnAttributes>
+		<ReturnAttributes>givenName sn displayName mail uid</ReturnAttributes>
     </DataConnector>
 
 </AttributeResolver>
