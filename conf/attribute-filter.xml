@@ -46,7 +46,7 @@
     </AttributeFilterPolicy>
 	-->
     <AttributeFilterPolicy id="releaseRandSAttributeBundle">
-        <PolicyRequirementRule xsi:type="AttributeRequesterEntityAttributeExactMatch"
+        <PolicyRequirementRule xsi:type="EntityAttributeExactMatch"
 			attributeName="http://macedir.org/entity-category"
 			attributeValue="http://refeds.org/category/research-and-scholarship"/>
         <AttributeRule attributeID="eduPersonPrincipalName">
