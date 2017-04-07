@@ -35,7 +35,7 @@
         </property>
     </bean>
 
-	<!-- Check if the FERPA restriction attribute is set -->
+    <!-- Check if the FERPA restriction attribute is set -->
     <bean id="isFERPA" class="net.shibboleth.idp.profile.logic.SimpleAttributePredicate">
       <property name="attributeValueMap">
         <map>
