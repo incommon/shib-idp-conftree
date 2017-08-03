@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+     This is example metadata only. Do *NOT* supply it as is without review,
+     and do *NOT* provide it in real time to your partners.
+
+     This metadata is not dynamic - it will not change as your configuration changes.
+-->
+<EntityDescriptor  xmlns="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:shibmd="urn:mace:shibboleth:metadata:1.0" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns:mdui="urn:oasis:names:tc:SAML:metadata:ui" entityID="https://shibboleth.example.org/idp/shibboleth">
+
+    <IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol urn:oasis:names:tc:SAML:1.1:protocol urn:mace:shibboleth:1.0">
+
+        <Extensions>
+            <shibmd:Scope regexp="false">example.org</shibmd:Scope>
+<!--
+    Fill in the details for your IdP here 
+
+            <mdui:UIInfo>
+                <mdui:DisplayName xml:lang="en">A Name for the IdP at shibboleth.example.org</mdui:DisplayName>
+                <mdui:Description xml:lang="en">Enter a description of your IdP at shibboleth.example.org</mdui:Description>
+                <mdui:Logo height="80" width="80">https://shibboleth.example.org/Path/To/Logo.png</mdui:Logo>
+            </mdui:UIInfo>
+-->
+        </Extensions>
+
+        <KeyDescriptor use="signing">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDQzCCAiugAwIBAgIUbEZuLbKAcQzDND914sXQScSszvowDQYJKoZIhvcNAQEL
+BQAwITEfMB0GA1UEAwwWc2hpYmJvbGV0aC5leGFtcGxlLm9yZzAeFw0xNzA4MDMw
+MDA3NThaFw0zNzA4MDMwMDA3NThaMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhh
+bXBsZS5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVr8AhZKq+
+QA/5F8EGRcf7uXfcVpN654RdICgpgB/zjvOpT0Qnw+YBraOpAJASUiTR/Ub5LUdC
+cya0qzMlScNrcimli+GAPUbyUkhzkP5YD8ikAfKy0X0acU7CMXkBahR6kYqc3mQO
+zGiDQImvDzfoDdOxP+cNyNhyPMgXQgdoIJzQFK9MKztXeq67aJ8lvx1R28JkIzzh
+kbGadvEe+Sp+5QE8NrLg4gjOtgFAGmugeZDFF70bZCAIIdh0rbWxCOk4lLjPtOkM
+4ZCEwhTG4WHvFS8Jhhv2qpQ+V+r6ifrFwetH6NeksY03jovMTGKnJt2Zr2nw/kM0
+YdXXgdClb2kRAgMBAAGjczBxMB0GA1UdDgQWBBQ5Yz+7JDneVDLb6W+47+mzrKGS
+RTBQBgNVHREESTBHghZzaGliYm9sZXRoLmV4YW1wbGUub3Jnhi1odHRwczovL3No
+aWJib2xldGguZXhhbXBsZS5vcmcvaWRwL3NoaWJib2xldGgwDQYJKoZIhvcNAQEL
+BQADggEBAFFyKRdpd/TLaF0iL9E2dnmOmWCXqqp53/z5PNTHFbeeriK6PB3w0Q06
+0ECHdjIbVfRYt15bZowyfUb9oIq+mw/tAsZs/B5nQagAgk4EzHfh63QaPZE6hgvJ
+t4I543cOlcPvDWhGuSXij9F6euOz2ke9lL1G5gTtgWvI5QvsKTDoPVXbXtw2fS0P
+iXZWsBA/0o+2KJxs3zz4y8wpFyl5s3ms5cG4W4A5xZQrUU2yZPwG49uSky/QhWR5
+b3F0TgvqbRFFTM3i1j//9bqs5RRGtY/M+pDaCxk2e8r9NXMWRb+DBe3xCdKDTIyw
+ZhTW1E3Hl11KDNf7E3lJwHUQpADwFCQ=
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+        <KeyDescriptor use="signing">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDRDCCAiygAwIBAgIVAMeyqDjBqHXNh9j4nJ2Vzua8mfU7MA0GCSqGSIb3DQEB
+CwUAMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhhbXBsZS5vcmcwHhcNMTcwODAz
+MDAwNzU3WhcNMzcwODAzMDAwNzU3WjAhMR8wHQYDVQQDDBZzaGliYm9sZXRoLmV4
+YW1wbGUub3JnMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlMzdKgBY
+YVP8F+y9HL4m8TeTAJt3C+R5ZVdFDnKXbN0ZlHneLwWfqf2VLnA6/00wlIueak75
+dnbrL7J/m28g20eYfAvwJ1Q+nwm2nTGM4veK1VwzhJK2NhIH3jvLG6DTik0CVNqG
+1eCWz47lHZktBbCKW7CdJRduUtBcjPL7scYWuzrUQHGejL1KmgEv939BBWtEh6fp
+xVFz8OjnJ7+NQA6+MYQ2l6ZpRDA+AGjQVRd4W7pGNkQlwVmDKHdqAD/iZZhHTrBU
+MTilE7k+NFZxueolWFs2rTbpP823tGp7mncEw72jblKZ2RQN9hbx+qz0bEmcZfGz
+OLsMbs4AJNpNrQIDAQABo3MwcTAdBgNVHQ4EFgQU/sxWnZsDNrrQVIWxe3a7sRYH
+7qAwUAYDVR0RBEkwR4IWc2hpYmJvbGV0aC5leGFtcGxlLm9yZ4YtaHR0cHM6Ly9z
+aGliYm9sZXRoLmV4YW1wbGUub3JnL2lkcC9zaGliYm9sZXRoMA0GCSqGSIb3DQEB
+CwUAA4IBAQCAG8qiJRZOSyc+et9l9bfDfhVslX2t5cVu+qORKyH7SgBiUnh698VT
+WwDTTLnh0MbPpp2ePRK9fwZlQAweNHkg1nLZcd4vG53O8juXHXEN4Y5ra1+lz/Ye
+LyO8tvTU9XlXXckFtlCCtF7S2LS/X8OH0bPXCHeJarq6ZNM8HSgjSaCbFqqNbKpv
+UgZEOKxVpEwOcasKlOalCyTKJylbtfqx+Lk92uZklmG7DzslE8cJIuqjS55m8qaj
+vmVhDFHYINiYbjfNOSeYwpxkhAHUw2flflqw/bCx7o+/XdU/ubHgN6q5ZHpnte24
+1w6+YrBjhjUAkYCfxOcTjlfE9IKXCrKS
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+        <KeyDescriptor use="encryption">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDRDCCAiygAwIBAgIVAP3jGt1ixK5Z0RLcQxlvH4UgPKYXMA0GCSqGSIb3DQEB
+CwUAMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhhbXBsZS5vcmcwHhcNMTcwODAz
+MDAwNzU3WhcNMzcwODAzMDAwNzU3WjAhMR8wHQYDVQQDDBZzaGliYm9sZXRoLmV4
+YW1wbGUub3JnMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAigTACHbG
+ERHyK2C9Bflj9eufn/gdvP+vZlduQZST8CHSVNrc0/39YR0yf725lFR8ThfOyMoP
+xwfQAhvRS5SZVXZQHhbABxJkjDCvf8DQN21UU+8UHdIYldY9uq2ub3La+YyHU5MS
+yXMSxj9pHec9tVlOe7oFjiGbBNcewBavSn+d+5YxzBZVR7k86bRwNtAfyPbZMwI0
+CZQ4NBjOQoqemDu/DuoZW7+Gefu5J+BprMJDDkBQ5NLPDWZwsvKpNpZnd45obxQq
+RTzndSI7eVJWb0nA8YUUaArK788W6Vz7NMLhLoq3VtOuW8PGWsKu9DimBHyxGA5C
+D8yAkiCXAUABCQIDAQABo3MwcTAdBgNVHQ4EFgQUNAeo+oRpwAej8Z963QfFGnEe
+wXQwUAYDVR0RBEkwR4IWc2hpYmJvbGV0aC5leGFtcGxlLm9yZ4YtaHR0cHM6Ly9z
+aGliYm9sZXRoLmV4YW1wbGUub3JnL2lkcC9zaGliYm9sZXRoMA0GCSqGSIb3DQEB
+CwUAA4IBAQBZxZeJXzgkTpfijeRs9QZL/Tnolml0ciqngOAjtGrK/QkhUuT0Yy1c
+Gg+wfQRlvpLW25SmwmIXVIY7YcFZWNH+rjgdyNO7gShzYk5Is2dSIJQHcZyL1ms3
+2I0RBL5pDyhl08+mVpeZ0APvW94K4cZ0iZ6X2pkBcfdVd3XRsFaJlo9iEOZfCE9N
++gT0WH7SU/OF1yKJJDLVPsfuyvgGJUuF+NFwqLX8BktCVThObleAjVSL/g/8cOVa
+FOZyH7qeX/+xmSbJgIx6f+HqHLkX2bwDvH77xGtYqvkVfLWKzt5LjAIjjqwzhUBC
+xFgugtW094wGu30sgexh+O/ZRgskcCFR
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+
+        <ArtifactResolutionService Binding="urn:oasis:names:tc:SAML:1.0:bindings:SOAP-binding" Location="https://shibboleth.example.org:8443/idp/profile/SAML1/SOAP/ArtifactResolution" index="1"/>
+        <ArtifactResolutionService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://shibboleth.example.org:8443/idp/profile/SAML2/SOAP/ArtifactResolution" index="2"/>
+
+        <!--
+        <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://shibboleth.example.org/idp/profile/SAML2/Redirect/SLO"/>
+        <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://shibboleth.example.org/idp/profile/SAML2/POST/SLO"/>
+        <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST-SimpleSign" Location="https://shibboleth.example.org/idp/profile/SAML2/POST-SimpleSign/SLO"/>
+        <SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://shibboleth.example.org:8443/idp/profile/SAML2/SOAP/SLO"/>
+        -->
+
+        <SingleSignOnService Binding="urn:mace:shibboleth:1.0:profiles:AuthnRequest" Location="https://shibboleth.example.org/idp/profile/Shibboleth/SSO"/>
+        <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://shibboleth.example.org/idp/profile/SAML2/POST/SSO"/>
+        <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST-SimpleSign" Location="https://shibboleth.example.org/idp/profile/SAML2/POST-SimpleSign/SSO"/>
+        <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://shibboleth.example.org/idp/profile/SAML2/Redirect/SSO"/>
+
+    </IDPSSODescriptor>
+
+
+    <AttributeAuthorityDescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:1.1:protocol">
+
+        <Extensions>
+            <shibmd:Scope regexp="false">example.org</shibmd:Scope>
+        </Extensions>
+
+        <KeyDescriptor use="signing">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDQzCCAiugAwIBAgIUbEZuLbKAcQzDND914sXQScSszvowDQYJKoZIhvcNAQEL
+BQAwITEfMB0GA1UEAwwWc2hpYmJvbGV0aC5leGFtcGxlLm9yZzAeFw0xNzA4MDMw
+MDA3NThaFw0zNzA4MDMwMDA3NThaMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhh
+bXBsZS5vcmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDVr8AhZKq+
+QA/5F8EGRcf7uXfcVpN654RdICgpgB/zjvOpT0Qnw+YBraOpAJASUiTR/Ub5LUdC
+cya0qzMlScNrcimli+GAPUbyUkhzkP5YD8ikAfKy0X0acU7CMXkBahR6kYqc3mQO
+zGiDQImvDzfoDdOxP+cNyNhyPMgXQgdoIJzQFK9MKztXeq67aJ8lvx1R28JkIzzh
+kbGadvEe+Sp+5QE8NrLg4gjOtgFAGmugeZDFF70bZCAIIdh0rbWxCOk4lLjPtOkM
+4ZCEwhTG4WHvFS8Jhhv2qpQ+V+r6ifrFwetH6NeksY03jovMTGKnJt2Zr2nw/kM0
+YdXXgdClb2kRAgMBAAGjczBxMB0GA1UdDgQWBBQ5Yz+7JDneVDLb6W+47+mzrKGS
+RTBQBgNVHREESTBHghZzaGliYm9sZXRoLmV4YW1wbGUub3Jnhi1odHRwczovL3No
+aWJib2xldGguZXhhbXBsZS5vcmcvaWRwL3NoaWJib2xldGgwDQYJKoZIhvcNAQEL
+BQADggEBAFFyKRdpd/TLaF0iL9E2dnmOmWCXqqp53/z5PNTHFbeeriK6PB3w0Q06
+0ECHdjIbVfRYt15bZowyfUb9oIq+mw/tAsZs/B5nQagAgk4EzHfh63QaPZE6hgvJ
+t4I543cOlcPvDWhGuSXij9F6euOz2ke9lL1G5gTtgWvI5QvsKTDoPVXbXtw2fS0P
+iXZWsBA/0o+2KJxs3zz4y8wpFyl5s3ms5cG4W4A5xZQrUU2yZPwG49uSky/QhWR5
+b3F0TgvqbRFFTM3i1j//9bqs5RRGtY/M+pDaCxk2e8r9NXMWRb+DBe3xCdKDTIyw
+ZhTW1E3Hl11KDNf7E3lJwHUQpADwFCQ=
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+        <KeyDescriptor use="signing">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDRDCCAiygAwIBAgIVAMeyqDjBqHXNh9j4nJ2Vzua8mfU7MA0GCSqGSIb3DQEB
+CwUAMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhhbXBsZS5vcmcwHhcNMTcwODAz
+MDAwNzU3WhcNMzcwODAzMDAwNzU3WjAhMR8wHQYDVQQDDBZzaGliYm9sZXRoLmV4
+YW1wbGUub3JnMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlMzdKgBY
+YVP8F+y9HL4m8TeTAJt3C+R5ZVdFDnKXbN0ZlHneLwWfqf2VLnA6/00wlIueak75
+dnbrL7J/m28g20eYfAvwJ1Q+nwm2nTGM4veK1VwzhJK2NhIH3jvLG6DTik0CVNqG
+1eCWz47lHZktBbCKW7CdJRduUtBcjPL7scYWuzrUQHGejL1KmgEv939BBWtEh6fp
+xVFz8OjnJ7+NQA6+MYQ2l6ZpRDA+AGjQVRd4W7pGNkQlwVmDKHdqAD/iZZhHTrBU
+MTilE7k+NFZxueolWFs2rTbpP823tGp7mncEw72jblKZ2RQN9hbx+qz0bEmcZfGz
+OLsMbs4AJNpNrQIDAQABo3MwcTAdBgNVHQ4EFgQU/sxWnZsDNrrQVIWxe3a7sRYH
+7qAwUAYDVR0RBEkwR4IWc2hpYmJvbGV0aC5leGFtcGxlLm9yZ4YtaHR0cHM6Ly9z
+aGliYm9sZXRoLmV4YW1wbGUub3JnL2lkcC9zaGliYm9sZXRoMA0GCSqGSIb3DQEB
+CwUAA4IBAQCAG8qiJRZOSyc+et9l9bfDfhVslX2t5cVu+qORKyH7SgBiUnh698VT
+WwDTTLnh0MbPpp2ePRK9fwZlQAweNHkg1nLZcd4vG53O8juXHXEN4Y5ra1+lz/Ye
+LyO8tvTU9XlXXckFtlCCtF7S2LS/X8OH0bPXCHeJarq6ZNM8HSgjSaCbFqqNbKpv
+UgZEOKxVpEwOcasKlOalCyTKJylbtfqx+Lk92uZklmG7DzslE8cJIuqjS55m8qaj
+vmVhDFHYINiYbjfNOSeYwpxkhAHUw2flflqw/bCx7o+/XdU/ubHgN6q5ZHpnte24
+1w6+YrBjhjUAkYCfxOcTjlfE9IKXCrKS
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+        <KeyDescriptor use="encryption">
+            <ds:KeyInfo>
+                    <ds:X509Data>
+                        <ds:X509Certificate>
+MIIDRDCCAiygAwIBAgIVAP3jGt1ixK5Z0RLcQxlvH4UgPKYXMA0GCSqGSIb3DQEB
+CwUAMCExHzAdBgNVBAMMFnNoaWJib2xldGguZXhhbXBsZS5vcmcwHhcNMTcwODAz
+MDAwNzU3WhcNMzcwODAzMDAwNzU3WjAhMR8wHQYDVQQDDBZzaGliYm9sZXRoLmV4
+YW1wbGUub3JnMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAigTACHbG
+ERHyK2C9Bflj9eufn/gdvP+vZlduQZST8CHSVNrc0/39YR0yf725lFR8ThfOyMoP
+xwfQAhvRS5SZVXZQHhbABxJkjDCvf8DQN21UU+8UHdIYldY9uq2ub3La+YyHU5MS
+yXMSxj9pHec9tVlOe7oFjiGbBNcewBavSn+d+5YxzBZVR7k86bRwNtAfyPbZMwI0
+CZQ4NBjOQoqemDu/DuoZW7+Gefu5J+BprMJDDkBQ5NLPDWZwsvKpNpZnd45obxQq
+RTzndSI7eVJWb0nA8YUUaArK788W6Vz7NMLhLoq3VtOuW8PGWsKu9DimBHyxGA5C
+D8yAkiCXAUABCQIDAQABo3MwcTAdBgNVHQ4EFgQUNAeo+oRpwAej8Z963QfFGnEe
+wXQwUAYDVR0RBEkwR4IWc2hpYmJvbGV0aC5leGFtcGxlLm9yZ4YtaHR0cHM6Ly9z
+aGliYm9sZXRoLmV4YW1wbGUub3JnL2lkcC9zaGliYm9sZXRoMA0GCSqGSIb3DQEB
+CwUAA4IBAQBZxZeJXzgkTpfijeRs9QZL/Tnolml0ciqngOAjtGrK/QkhUuT0Yy1c
+Gg+wfQRlvpLW25SmwmIXVIY7YcFZWNH+rjgdyNO7gShzYk5Is2dSIJQHcZyL1ms3
+2I0RBL5pDyhl08+mVpeZ0APvW94K4cZ0iZ6X2pkBcfdVd3XRsFaJlo9iEOZfCE9N
++gT0WH7SU/OF1yKJJDLVPsfuyvgGJUuF+NFwqLX8BktCVThObleAjVSL/g/8cOVa
+FOZyH7qeX/+xmSbJgIx6f+HqHLkX2bwDvH77xGtYqvkVfLWKzt5LjAIjjqwzhUBC
+xFgugtW094wGu30sgexh+O/ZRgskcCFR
+                        </ds:X509Certificate>
+                    </ds:X509Data>
+            </ds:KeyInfo>
+
+        </KeyDescriptor>
+
+        <AttributeService Binding="urn:oasis:names:tc:SAML:1.0:bindings:SOAP-binding" Location="https://shibboleth.example.org:8443/idp/profile/SAML1/SOAP/AttributeQuery"/>
+        <!-- <AttributeService Binding="urn:oasis:names:tc:SAML:2.0:bindings:SOAP" Location="https://shibboleth.example.org:8443/idp/profile/SAML2/SOAP/AttributeQuery"/> -->
+        <!-- If you uncomment the above you should add urn:oasis:names:tc:SAML:2.0:protocol to the protocolSupportEnumeration above -->
+
+    </AttributeAuthorityDescriptor>
+
+</EntityDescriptor>
