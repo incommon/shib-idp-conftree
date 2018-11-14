@@ -254,7 +254,7 @@
                 %{idp.attribute.resolver.LDAP.searchFilter}
             ]]>
         </FilterTemplate>
-                <ReturnAttributes>givenName sn displayName mail uid</ReturnAttributes>
+                <ReturnAttributes>* +</ReturnAttributes>
     </DataConnector>
 
     <!-- Example Relational Database Connector -->
