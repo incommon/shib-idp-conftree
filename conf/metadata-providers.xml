@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- This file is an EXAMPLE metadata configuration file. -->
 <MetadataProvider id="ShibbolethMetadata" xsi:type="ChainingMetadataProvider"
     xmlns="urn:mace:shibboleth:2.0:metadata"
     xmlns:resource="urn:mace:shibboleth:2.0:resource"
@@ -9,7 +10,7 @@
                         urn:mace:shibboleth:2.0:resource http://shibboleth.net/schema/idp/shibboleth-resource.xsd 
                         urn:mace:shibboleth:2.0:security http://shibboleth.net/schema/idp/shibboleth-security.xsd
                         urn:oasis:names:tc:SAML:2.0:metadata http://docs.oasis-open.org/security/saml/v2.0/saml-schema-metadata-2.0.xsd">
-                        
+
     <!-- ========================================================================================== -->
     <!--                             Metadata Configuration                                         -->
     <!--                                                                                            -->
@@ -62,22 +63,16 @@
     <MetadataProvider id="LocalMetadata"  xsi:type="FilesystemMetadataProvider" metadataFile="PATH_TO_YOUR_METADATA"/>
     -->
 
-	<MetadataProvider id="InCommonMetadata"
-                xsi:type="FileBackedHTTPMetadataProvider"
-                backingFile="%{idp.home}/metadata/localCopyFromInCommon.xml"
-                metadataURL="http://md.incommon.org/InCommon/InCommon-metadata.xml"
-                maxRefreshDelay="PT8H">
-					  
-		<MetadataFilter xsi:type="RequiredValidUntil" maxValidityInterval="P14D" />
-			
-		<MetadataFilter xsi:type="SignatureValidation"
-			certificateFile="${idp.home}/credentials/inc-md-cert.pem" />
-				
-		<MetadataFilter xsi:type="EntityRoleWhiteList">
-			<RetainedRole>md:SPSSODescriptor</RetainedRole>
-		</MetadataFilter>
-			
-    </MetadataProvider>
 
-	
+    <!--
+    Example CAS metadata source.
+    -->
+
+    <!--
+    <MetadataProvider id="CasMetadata"
+                      xsi:type="FilesystemMetadataProvider"
+                      metadataFile="PATH_TO_YOUR_METADATA"
+                      indexesRef="shibboleth.CASMetadataIndices" />
+    -->
+
 </MetadataProvider>
