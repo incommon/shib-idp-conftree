@@ -74,16 +74,14 @@
        | evaluates to true under any condition, a server-side storage service must be enabled for IdP session
        | storage. The most common non-default value is "alwaysTrue."
        -->
-    <bean id="shibboleth.CASProxyValidateIdPSessionPredicate"
-          class="com.google.common.base.Predicates"
-          factory-method="alwaysFalse" />
+    <bean id="shibboleth.CASProxyValidateIdPSessionPredicate" parent="shibboleth.Conditions.FALSE" />
 
     <!--
        | Uncomment the following bean if you want to ignore jsessionid artifacts in service URLs.
        | Those sorts of URLs are commonly emitted by Java servlet-based web applications.
        -->
     <!--<bean id="shibboleth.CASServiceComparator"
-          class="net.shibboleth.idp.cas.service.impl.DefaultServiceComparator"
+          class="net.shibboleth.idp.cas.service.DefaultServiceComparator"
           c:parameterNames="[a-z]+sessionid" />-->
 
     <!--
