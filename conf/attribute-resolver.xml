@@ -47,7 +47,7 @@
         <InputDataConnector ref="myLDAP" attributeNames="pager"/>
     </AttributeDefinition>
 
-    <AttributeDefinition xsi:type="Simple" id="surname">
+    <AttributeDefinition xsi:type="Simple" id="sn">
         <InputDataConnector ref="myLDAP" attributeNames="sn"/>
     </AttributeDefinition>
 
