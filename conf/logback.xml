@@ -48,16 +48,17 @@
     <logger name="org.ldaptive" level="${idp.loglevel.ldap}"/>
 
     <!-- Logs embedded HTTP client messages -->
-    <logger name="org.apache.http" level="${idp.loglevel.httpclient}"/>
+    <logger name="org.apache.hc" level="${idp.loglevel.httpclient}"/>
     
     <!-- Logs inbound and outbound protocols messages at DEBUG level -->
     <logger name="PROTOCOL_MESSAGE" level="${idp.loglevel.messages}" />
 
     <!-- Logs unencrypted SAML at DEBUG level -->
     <logger name="org.opensaml.saml.saml2.encryption.Encrypter" level="${idp.loglevel.encryption}" />
+    <logger name="org.opensaml.saml.saml2.encryption.Decrypter" level="${idp.loglevel.encryption}" />
 
     <!-- Logs system properties during startup at DEBUG level -->
-    <logger name="net.shibboleth.idp.log.LogbackLoggingService" level="${idp.loglevel.props}" />
+    <logger name="net.shibboleth.idp.admin.impl.LogImplementationDetails" level="${idp.loglevel.props}" />
 
     <!-- Especially chatty. -->
     <logger name="org.apache.xml.security" level="${idp.loglevel.xmlsec}" />
@@ -155,6 +156,8 @@
         <suffixPattern>[%thread] %logger %msg</suffixPattern>
     </appender>
 
+    <!-- Top level loggers. -->
+
     <logger name="Shibboleth-Audit" level="ALL">
         <appender-ref ref="${idp.audit.appender:-IDP_AUDIT}"/>
     </logger>
@@ -172,4 +175,22 @@
         <appender-ref ref="${idp.warn.appender:-IDP_WARN}" />
     </root>
 
+    <!-- Example routing Password flow auditing to separate location (extend to other flows as needed). -->
+    
+    <!--
+    <appender name="IDP_PASSWORD_AUDIT" class="ch.qos.logback.core.FileAppender">
+        <File>${idp.logfiles}/idp-password-audit.log</File>
+
+
+        <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+            <charset>UTF-8</charset>
+            <Pattern>%msg%n</Pattern>
+        </encoder>
+    </appender>
+    
+    <logger name="Shibboleth-Audit.Password" level="ALL" additivity="false">
+        <appender-ref ref="IDP_PASSWORD_AUDIT"/>
+    </logger>
+    -->
+    
 </configuration>
